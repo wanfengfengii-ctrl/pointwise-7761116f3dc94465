@@ -1,0 +1,17 @@
+{
+  "notice": "更正：请右转。",
+  "drafts": [
+    {"cue": "C", "revision": "R1", "fragments": [
+      {"fragment": "A", "order": 2, "text": "请"},
+      {"fragment": "B", "order": 10, "text": "右转"},
+      {"fragment": "D", "order": 20, "text": "到蓝厅"}
+    ]},
+    {"cue": "C", "revision": "R2", "fragments": [
+      {"fragment": "A2", "order": 2, "text": "请"},
+      {"fragment": "B", "order": 10, "text": "右转"}
+    ]},
+    {"cue": "C", "revision": "R3", "fragments": [
+      {"fragment": "A", "order": 2, "text": "请"}
+    ]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "session": "matinee",
+  "drafts": [
+    {"cue": "C", "revision": "R0", "fragments": [
+      {"fragment": "B", "order": 10, "text": "左转"},
+      {"fragment": "A", "order": 2, "text": "请"},
+      {"fragment": "C", "order": 20, "text": "进厅"}
+    ]},
+    {"cue": "K", "revision": "R0", "fragments": [
+      {"fragment": "F", "order": 1, "text": "灯光"},
+      {"fragment": "G", "order": 2, "text": "放映"}
+    ]}
+  ],
+  "entries": [
+    {"cue": "C", "revision": "R0"},
+    {"cue": "K", "revision": "R0"}
+  ]
+}
